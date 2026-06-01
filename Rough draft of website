@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hood to Hood | Mobile Car Detailing</title>
+  <style>
+    :root{
+      --bg:#071017;
+      --panel:#0f1722;
+      --panel2:#111c29;
+      --text:#eef4f8;
+      --muted:#a9b4c0;
+      --line:#223244;
+      --accent:#20c374;
+      --accent2:#1f8fff;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:linear-gradient(180deg,#050b10 0%, #071017 40%, #05080b 100%);
+      color:var(--text);
+    }
+    a{text-decoration:none;color:inherit}
+    .wrap{max-width:1150px;margin:0 auto;padding:0 20px}
+    header{
+      position:sticky;top:0;z-index:20;
+      background:rgba(7,16,23,.88);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid var(--line);
+    }
+    nav{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:16px 0;gap:16px;
+    }
+    .brand{font-weight:800;letter-spacing:.4px;font-size:1.15rem}
+    .links{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.98rem}
+    .btn{
+      display:inline-block;
+      padding:14px 18px;
+      border-radius:12px;
+      font-weight:700;
+      transition:.2s ease;
+      text-align:center;
+    }
+    .btn.primary{background:var(--accent);color:#052012}
+    .btn.secondary{background:transparent;border:1px solid var(--line);color:var(--text)}
+    .btn:hover{transform:translateY(-1px);opacity:.95}
+    .hero{
+      display:grid;
+      grid-template-columns:1.1fr .9fr;
+      gap:30px;
+      align-items:center;
+      padding:54px 0 24px;
+    }
+    .eyebrow{
+      color:#84f0b3;
+      font-size:.82rem;
+      text-transform:uppercase;
+      letter-spacing:1.7px;
+      font-weight:700;
+    }
+    h1{
+      font-size:clamp(2.4rem,5vw,4.9rem);
+      line-height:1.02;
+      margin:10px 0 14px;
+    }
+    p{
+      color:var(--muted);
+      line-height:1.7;
+      margin:0;
+    }
+    .hero p{font-size:1.08rem;max-width:62ch}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+    .heroimg{
+      border-radius:24px;
+      overflow:hidden;
+      border:1px solid var(--line);
+      background:var(--panel);
+      box-shadow:0 20px 60px rgba(0,0,0,.35);
+    }
+    .heroimg img{width:100%;height:100%;object-fit:cover;display:block}
+    section{padding:30px 0}
+    .section-title{font-size:2rem;margin:0 0 10px}
+    .grid3{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+    .services{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:18px;
+    }
+    .card, .contactbox{
+      background:linear-gradient(180deg,var(--panel),var(--panel2));
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:20px;
+    }
+    .card h3, .contactbox h3{margin:0 0 10px}
+    .price{
+      font-size:1.9rem;
+      font-weight:800;
+      color:#8df5b7;
+      margin:6px 0 8px;
+    }
+    .muted{color:var(--muted)}
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+    }
+    .gallery img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:16px;
+      border:1px solid var(--line);
+      background:#0a1118;
+    }
+    .contact{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+    .contactinfo p{margin-bottom:10px}
+    form{display:grid;gap:12px}
+    input, textarea{
+      width:100%;
+      border-radius:12px;
+      border:1px solid #2b3a4b;
+      background:#08111a;
+      color:var(--text);
+      padding:14px 14px;
+      font-size:1rem;
+      outline:none;
+    }
+    textarea{min-height:130px;resize:vertical}
+    .smallnote{font-size:.93rem;color:var(--muted);margin-top:10px}
+    footer{
+      padding:28px 0 44px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      margin-top:16px;
+    }
+    @media (max-width: 900px){
+      .hero,.services,.contact,.grid3,.gallery{grid-template-columns:1fr}
+      .links{display:none}
+      .gallery img{height:220px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">Hood to Hood</div>
+      <div class="links">
+        <a href="#services">Services</a>
+        <a href="#gallery">Photos</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="btn primary" href="#contact">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Mobile Car Detailing</div>
+      <h1>Clean cars, honest prices, and service that comes to you.</h1>
+      <p>
+        Hood to Hood delivers mobile detailing for drivers who want a professional clean without the hassle.
+        Check out our services, see sample photos, and contact us to schedule your detail.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Get a Quote</a>
+        <a class="btn secondary" href="#services">View Services</a>
+      </div>
+    </div>
+
+    <div class="heroimg">
+      <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/bb1d4f92907e5aac7cee9284e3c2b37bd85c6b07.jpg" alt="Exterior car detailing" />
+    </div>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">Services and Pricing</h2>
+    <p class="muted">Straightforward packages for everything from a basic wash to a deep clean.</p>
+    <div class="services">
+      <div class="card">
+        <h3>Basic Wash</h3>
+        <div class="price">$50</div>
+        <p class="muted">A quick exterior refresh for everyday maintenance.</p>
+      </div>
+      <div class="card">
+        <h3>Interior Detail</h3>
+        <div class="price">$100</div>
+        <p class="muted">Vacuuming, wipe-down, and a thorough interior clean.</p>
+      </div>
+      <div class="card">
+        <h3>Full Detail</h3>
+        <div class="price">$175</div>
+        <p class="muted">Complete inside-and-out service for a major reset.</p>
+      </div>
+      <div class="card">
+        <h3>Deep / Very Messy Cars</h3>
+        <div class="price">$200+</div>
+        <p class="muted">For heavily soiled vehicles and extra cleanup time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Why choose Hood to Hood</h2>
+    <div class="grid3">
+      <div class="card">
+        <h3>Mobile service</h3>
+        <p class="muted">We come to your home, work, or preferred location.</p>
+      </div>
+      <div class="card">
+        <h3>Visible results</h3>
+        <p class="muted">Before-and-after style photos help customers see the difference.</p>
+      </div>
+      <div class="card">
+        <h3>Easy contact</h3>
+        <p class="muted">Call, text, or send a message to book fast.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2 class="section-title">Photo Gallery</h2>
+    <p class="muted">Replace these sample images with your own real work photos when you're ready.</p>
+    <div class="gallery">
+      <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/8438f130721f43755de33f22940daa773246cc5d.jpg" alt="Interior detailing" />
+      <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/d88e277509fd8e2bd95f16e79937c766f12e55e4.jpg" alt="Exterior wash" />
+      <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/ae8c964f60272f7ef95733973a598fb04312bd4c.jpg" alt="Before and after detailing" />
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact">
+      <div class="contactbox contactinfo">
+        <h3>Get in touch</h3>
+        <p><strong>Phone:</strong> (your number here)</p>
+        <p><strong>Email:</strong> (your email here)</p>
+        <p><strong>Service Area:</strong> Bend, Oregon and nearby areas</p>
+        <p class="smallnote">For deep-clean vehicles or very messy interiors, send photos first for the most accurate quote.</p>
+        <a class="btn primary" href="tel:0000000000">Call Now</a>
+      </div>
+
+      <div class="contactbox">
+        <h3>Request a Detail</h3>
+        <form>
+          <input type="text" placeholder="Your Name" />
+          <input type="tel" placeholder="Phone Number" />
+          <input type="email" placeholder="Email Address" />
+          <textarea placeholder="Tell us what your car needs"></textarea>
+          <a class="btn primary" href="#">Send Request</a>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">© 2026 Hood to Hood Mobile Detailing</div>
+</footer>
+
+</body>
+</html>
